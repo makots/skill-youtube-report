@@ -1,0 +1,12 @@
+[project]
+name = "youtube-report"
+version = "0.1.0"
+description = "YouTube Report skill for Claude Code"
+requires-python = ">=3.10"
+dependencies = [
+    "google-api-python-client>=2.100.0",
+    "google-auth>=2.23.0",
+]
+
+[tool.uv]
+dev-dependencies = []
